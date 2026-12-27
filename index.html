@@ -3,20 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portfolio and resume of Prasad Balaso Ainapure, Data Analyst and Computer Science Engineer.">
-<title>Prasad Ainapure | Data Analyst & AI Developer</title>
+<meta name="description" content="Professional resume of Prasad Balaso Ainapure, Computer Science Engineer and Data Analyst.">
+<title>Prasad Balaso Ainapure | Professional Resume</title>
 
 <style>
 :root {
-  --bg: #091525;
-  --surface: #14263b;
-  --border: #2c4660;
-  --accent: #65d8fa;
+  --bg: #0b1424;
+  --card: #16283e;
+  --border: #304a64;
+  --accent: #83dfff;
   --text: #edf5ff;
-  --muted: #b8cbdd;
+  --muted: #c4d3e4;
 }
+
 * { box-sizing: border-box; }
+
 html { scroll-behavior: smooth; }
+
 body {
   margin: 0;
   background: var(--bg);
@@ -24,67 +27,110 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.7;
 }
+
 a { color: var(--accent); }
-a:focus-visible { outline: 3px solid #ffda78; }
+
+a:focus-visible {
+  outline: 3px solid #ffdb77;
+  outline-offset: 3px;
+}
+
+header {
+  background: linear-gradient(135deg, #183f60, #0b1424);
+}
+
 nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
   max-width: 1100px;
   margin: auto;
   padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
 }
-nav a { margin-right: 12px; text-decoration: none; }
-header {
-  background: linear-gradient(135deg, #102d4a, #091525);
+
+nav a {
+  text-decoration: none;
+  margin-right: 12px;
 }
+
 .hero {
   max-width: 1100px;
   margin: auto;
-  padding: 65px 22px 85px;
+  padding: 65px 22px 75px;
 }
+
 .hero h1 {
-  font-size: clamp(38px, 7vw, 70px);
-  line-height: 1.12;
+  font-size: clamp(36px, 6vw, 65px);
+  line-height: 1.15;
   margin: 15px 0;
 }
-.hero p { max-width: 780px; }
+
+.hero p {
+  max-width: 850px;
+}
+
 .subtitle {
   color: var(--accent);
   font-weight: bold;
   letter-spacing: 1px;
 }
+
 main {
   max-width: 1100px;
   margin: auto;
   padding: 20px;
 }
-section { margin: 35px 0 55px; }
+
+section {
+  margin: 35px 0 55px;
+}
+
 h2 {
   color: var(--accent);
   font-size: 28px;
   border-bottom: 1px solid var(--border);
   padding-bottom: 12px;
 }
-h3 { margin: 0 0 10px; }
-p, li { color: var(--muted); }
-li { margin-bottom: 8px; }
-ul { padding-left: 22px; }
+
+h3 {
+  margin: 0 0 10px;
+}
+
+p, li {
+  color: var(--muted);
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
   gap: 20px;
 }
+
 .card {
-  background: var(--surface);
+  background: var(--card);
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 25px;
 }
-.card h3 { color: white; }
-.date { color: var(--accent); font-size: 14px; }
+
+.card h3 {
+  color: white;
+}
+
+.date {
+  color: var(--accent);
+  font-size: 14px;
+}
+
 .button {
   display: inline-block;
   background: var(--accent);
@@ -95,29 +141,50 @@ ul { padding-left: 22px; }
   text-decoration: none;
   margin: 10px 10px 0 0;
 }
+
 .button.secondary {
   background: transparent;
   border: 1px solid var(--accent);
   color: var(--accent);
 }
+
 .skill {
   display: inline-block;
-  background: #203b55;
-  border: 1px solid #38536e;
+  background: #25435f;
+  border: 1px solid #42637e;
   padding: 7px 13px;
   margin: 5px;
   border-radius: 25px;
   color: white;
 }
+
+.skill-group {
+  margin-bottom: 25px;
+}
+
+.skill-group h3 {
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
 footer {
   text-align: center;
   padding: 30px;
   border-top: 1px solid var(--border);
 }
-@media(max-width: 600px) {
-  nav { gap: 8px; }
-  .hero { padding: 40px 20px 55px; }
-  .card { padding: 20px; }
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 20px 55px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  nav {
+    gap: 8px;
+  }
 }
 </style>
 </head>
@@ -125,60 +192,102 @@ footer {
 <body>
 
 <header>
+
 <nav>
   <strong>PRASAD AINAPURE</strong>
   <div>
     <a href="#about">About</a>
+    <a href="#education">Education</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
+    <a href="#certifications">Certifications</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
 
 <div class="hero">
   <div class="subtitle">
-    DATA ANALYST | COMPUTER SCIENCE ENGINEER
+    COMPUTER SCIENCE ENGINEER | DATA ANALYST
   </div>
 
-  <h1>Prasad Balaso<br>Ainapure</h1>
+  <h1>Prasad Balaso Ainapure</h1>
 
   <p>
     Computer Science graduate with experience in Data Analytics,
-    Machine Learning, Agentic AI, Business Intelligence and
-    Web Development.
+    Data Science, Machine Learning, Agentic AI,
+    Business Intelligence and Web Development.
   </p>
 
   <p>
-    I work with Python, SQL, Power BI and machine learning
-    technologies to transform data into actionable insights,
-    automate reporting and develop intelligent applications.
+    Skilled in Python, SQL, Excel, Power BI, Tableau
+    and machine learning technologies to analyze data,
+    automate reporting and deliver actionable insights.
   </p>
 
   <a class="button" href="#projects">Explore My Projects</a>
+
   <a class="button secondary"
      href="https://github.com/prasad5778"
-     target="_blank" rel="noopener">GitHub Profile</a>
+     target="_blank" rel="noopener">
+    GitHub Profile
+  </a>
 </div>
+
 </header>
 
 <main>
 
 <section id="about">
-<h2>About Me</h2>
+<h2>Professional Profile</h2>
+
 <div class="card">
 <p>
-I am a passionate and motivated Computer Science graduate
-from DKTE Society's Textile & Engineering Institute,
-Ichalkaranji.
+A passionate and motivated Computer Science graduate
+eager to apply academic knowledge in real-world projects.
+Proficient in Agentic AI, Data Analytics, Web Development,
+Data Science and Machine Learning with hands-on project
+and internship experience.
 </p>
+
 <p>
-My expertise includes Agentic AI, Data Analytics,
-Data Science, Machine Learning and Web Development.
-I have hands-on experience developing Power BI and Tableau
-dashboards, automating recurring reports and improving
-business KPI visibility.
+Experienced in building Power BI and Tableau dashboards,
+automating recurring reporting and improving KPI visibility.
 </p>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Bachelor of Technology (Computer Science)</h3>
+
+<p>
+DKTE Society's Textile & Engineering Institute,
+Ichalkaranji
+</p>
+
+<div class="date">February 2021 - June 2024</div>
+
+<p><strong>Grade: 6.5 CGPA</strong></p>
+</div>
+
+<div class="card">
+<h3>Higher Secondary Certificate</h3>
+
+<p>
+Manere High School & Junior College,
+Ichalkaranji
+</p>
+
+<div class="date">June 2018 - July 2020</div>
+
+<p><strong>Grade: 70%</strong></p>
+</div>
+
 </div>
 </section>
 
@@ -186,64 +295,83 @@ business KPI visibility.
 <h2>Professional Experience</h2>
 
 <div class="grid">
+
 <div class="card">
 <h3>Junior Data Analyst</h3>
-<p>Stoic & Salamander Global Corporation Pvt. Ltd., Pune</p>
+
+<p>
+<strong>
+Stoic & Salamander Global Corporation Pvt. Ltd., Pune
+</strong>
+</p>
+
 <div class="date">October 2025 - Present</div>
+
 <ul>
-<li>Analyzed multi-source datasets using SQL, Excel and Python (Pandas).</li>
-<li>Developed interactive Power BI and Tableau dashboards for KPI monitoring.</li>
-<li>Automated recurring reports, reducing manual reporting time by 30%.</li>
-<li>Cleaned and transformed CRM, ERP and database data, improving data reliability by 25%.</li>
-<li>Conducted root-cause analysis, statistical analysis and A/B testing to support business decisions.</li>
+<li>
+Analyzed large multi-source datasets using SQL,
+Excel and Python (Pandas) to identify business trends.
+</li>
+
+<li>
+Designed and maintained Power BI and Tableau dashboards
+for KPI monitoring.
+</li>
+
+<li>
+Automated recurring reports, reducing manual
+reporting time by 30%.
+</li>
+
+<li>
+Cleaned, validated and transformed CRM, ERP
+and database data, improving reliability by 25%.
+</li>
+
+<li>
+Conducted root-cause and statistical analysis,
+including A/B testing, to support business decisions.
+</li>
 </ul>
 </div>
 
 <div class="card">
 <h3>Data Science Intern</h3>
-<p>Rubics | Remote</p>
+
+<p><strong>Rubics (Remote)</strong></p>
+
 <div class="date">January 2024 - March 2024</div>
+
 <ul>
-<li>Performed data preprocessing and visualization.</li>
-<li>Developed machine learning models.</li>
-<li>Applied regression and classification techniques to real-world problems.</li>
+<li>
+Performed data preprocessing and visualization.
+</li>
+
+<li>
+Built machine learning models.
+</li>
+
+<li>
+Applied regression and classification techniques
+to real-world problems.
+</li>
 </ul>
-</div>
-</div>
-</section>
-
-<section id="education">
-<h2>Education</h2>
-<div class="grid">
-
-<div class="card">
-<h3>Bachelor of Technology</h3>
-<p>Computer Science</p>
-<p>DKTE Society's Textile & Engineering Institute, Ichalkaranji</p>
-<div class="date">February 2021 - June 2024</div>
-<p><strong>CGPA: 6.5</strong></p>
-</div>
-
-<div class="card">
-<h3>Higher Secondary Certificate</h3>
-<p>Manere High School & Junior College, Ichalkaranji</p>
-<div class="date">June 2018 - July 2020</div>
-<p><strong>Percentage: 70%</strong></p>
 </div>
 
 </div>
 </section>
 
 <section id="projects">
-<h2>Featured Projects</h2>
+<h2>Projects</h2>
 
 <div class="grid">
 
 <div class="card">
-<h3>01. Lead Scoring AI Agent</h3>
-<p>Python | Anthropic Claude API | Agentic AI</p>
+<h3>1. Lead Scoring AI Agent</h3>
+<p>Python | Anthropic Claude API | Agentic AI | Tool Calling</p>
+
 <ul>
-<li>Built an autonomous AI system to evaluate and prioritize business leads.</li>
+<li>Built an agentic AI system to evaluate and prioritize business leads.</li>
 <li>Designed a ReAct-style reasoning loop for iterative decision-making.</li>
 <li>Implemented tool-calling orchestration for analysis, scoring and classification.</li>
 <li>Integrated structured memory handling for consistent multi-step reasoning.</li>
@@ -251,69 +379,77 @@ business KPI visibility.
 </div>
 
 <div class="card">
-<h3>02. EV Social Media Analysis</h3>
+<h3>2. EV Social Media Analysis</h3>
 <p>Python | Pandas | NumPy | Power BI</p>
+
 <ul>
-<li>Analyzed customer sentiment and engagement trends in the EV market.</li>
+<li>Analyzed EV market social media discussions for customer sentiment and engagement.</li>
 <li>Improved data cleaning efficiency by 30%.</li>
 <li>Built Power BI dashboards, reducing reporting time by 40%.</li>
 <li>Delivered insights that improved audience engagement by 20%.</li>
 </ul>
+
 <a href="https://github.com/prasad5778/EV-SocialMedia-Analysis"
 target="_blank" rel="noopener">View Project →</a>
 </div>
 
 <div class="card">
-<h3>03. Lead Quality Predictor</h3>
+<h3>3. Lead Quality Predictor</h3>
 <p>Python | Scikit-learn | Machine Learning</p>
+
 <ul>
 <li>Developed classification models to predict lead quality.</li>
-<li>Performed data preprocessing, missing-value handling and feature engineering.</li>
+<li>Performed data preprocessing, feature engineering and missing-value handling.</li>
 <li>Trained Logistic Regression and Random Forest models.</li>
-<li>Supported marketing and sales lead prioritization.</li>
+<li>Supported lead prioritization and marketing decisions.</li>
 </ul>
+
 <a href="https://github.com/prasad5778/lead-quality-predictor"
 target="_blank" rel="noopener">View Project →</a>
 </div>
 
 <div class="card">
-<h3>04. Sales Performance Analysis</h3>
+<h3>4. Sales Performance Analysis</h3>
 <p>Power BI | SQL | Power Query | DAX</p>
+
 <ul>
 <li>Developed an interactive Sales Performance Dashboard.</li>
-<li>Analyzed product performance, sales trends and regional insights.</li>
-<li>Transformed data using Power Query.</li>
+<li>Analyzed sales trends, product performance and regional insights.</li>
+<li>Cleaned and transformed sales data using Power Query.</li>
 <li>Created DAX measures for total sales, profit and growth trends.</li>
 </ul>
+
 <a href="https://github.com/prasad5778/Sales_Performance_Dashboard"
 target="_blank" rel="noopener">View Project →</a>
 </div>
 
 <div class="card">
-<h3>05. Financial Risk Dashboard</h3>
+<h3>5. Financial Risk Dashboard</h3>
 <p>Power BI | Data Modeling | DAX</p>
+
 <ul>
-<li>Designed a star-schema model with fact and dimension tables.</li>
+<li>Designed a star-schema data model with fact and dimension tables.</li>
 <li>Integrated credit, market and operational risk data.</li>
 <li>Created measures for default rate, portfolio performance and risk scoring.</li>
-<li>Developed interactive risk monitoring visualizations.</li>
+<li>Built interactive risk-monitoring dashboards.</li>
 </ul>
 </div>
 
 <div class="card">
-<h3>06. Texas Salary Prediction</h3>
+<h3>6. Texas Salary Prediction</h3>
 <p>Python | Linear Regression | Random Forest</p>
+
 <ul>
-<li>Developed models to estimate salary using experience, role and location.</li>
-<li>Handled missing values and categorical encoding.</li>
-<li>Performed feature scaling and exploratory data analysis.</li>
-<li>Identified important factors affecting salary predictions.</li>
+<li>Developed models to estimate salary based on experience, role and location.</li>
+<li>Performed missing-value treatment, categorical encoding and feature scaling.</li>
+<li>Conducted exploratory data analysis and feature selection.</li>
 </ul>
 </div>
 
 <div class="card">
-<h3>07. Multilanguage Voice-Controlled Robot</h3>
+<h3>7. Multilanguage Voice-Controlled Robot</h3>
 <p>Python | Arduino/Raspberry Pi | NLP</p>
+
 <ul>
 <li>Developed a multilingual voice-controlled robotic system.</li>
 <li>Implemented speech recognition and NLP-based command interpretation.</li>
@@ -329,15 +465,21 @@ target="_blank" rel="noopener">View Project →</a>
 <h2>Technical Skills</h2>
 
 <div class="card">
-<h3>Programming</h3>
+
+<div class="skill-group">
+<h3>1. Programming</h3>
+
 <span class="skill">Python</span>
 <span class="skill">Java</span>
 <span class="skill">JavaScript</span>
 <span class="skill">HTML</span>
 <span class="skill">CSS</span>
 <span class="skill">Node.js</span>
+</div>
 
-<h3>Data Science & Machine Learning</h3>
+<div class="skill-group">
+<h3>2. Data Science & Machine Learning</h3>
+
 <span class="skill">Pandas</span>
 <span class="skill">NumPy</span>
 <span class="skill">Scikit-learn</span>
@@ -345,25 +487,36 @@ target="_blank" rel="noopener">View Project →</a>
 <span class="skill">Seaborn</span>
 <span class="skill">Machine Learning</span>
 <span class="skill">Classification</span>
+</div>
 
-<h3>Business Intelligence & Analytics</h3>
-<span class="skill">Power BI</span>
-<span class="skill">SQL</span>
-<span class="skill">Dashboard Development</span>
-<span class="skill">KPI Tracking</span>
-<span class="skill">Tableau</span>
+<div class="skill-group">
+<h3>3. Cloud & DevOps</h3>
 
-<h3>Cloud & DevOps</h3>
 <span class="skill">AWS</span>
 <span class="skill">Linux</span>
 <span class="skill">GitHub</span>
 <span class="skill">Docker</span>
 <span class="skill">Jenkins</span>
+</div>
 
-<h3>Web Development</h3>
+<div class="skill-group">
+<h3>4. Business Intelligence & Analytics</h3>
+
+<span class="skill">Power BI</span>
+<span class="skill">SQL</span>
+<span class="skill">Dashboard Development</span>
+<span class="skill">KPI Tracking</span>
+<span class="skill">Tableau</span>
+</div>
+
+<div class="skill-group">
+<h3>5. Web Development</h3>
+
 <span class="skill">Frontend Design</span>
 <span class="skill">Backend Integration</span>
 <span class="skill">Web Development</span>
+</div>
+
 </div>
 </section>
 
@@ -371,6 +524,7 @@ target="_blank" rel="noopener">View Project →</a>
 <h2>Certifications & Training</h2>
 
 <div class="grid">
+
 <div class="card">
 <h3>Advanced Certification in Cloud Computing & DevOps</h3>
 <p>IIT Patna</p>
@@ -399,6 +553,7 @@ target="_blank" rel="noopener">View Project →</a>
 <p>IBM</p>
 <div class="date">June 2022 - November 2022</div>
 </div>
+
 </div>
 </section>
 
@@ -407,16 +562,33 @@ target="_blank" rel="noopener">View Project →</a>
 
 <div class="card">
 <h3>Let's Connect</h3>
+
 <p><strong>Name:</strong> Prasad Balaso Ainapure</p>
+
 <p><strong>Location:</strong> Ichalkaranji, 416116, India</p>
-<p><strong>Email:</strong>
+
+<p>
+<strong>Email:</strong>
 <a href="mailto:ainapureprasad21@gmail.com">
-ainapureprasad21@gmail.com</a></p>
-<p><strong>Phone:</strong>
-<a href="tel:+917248929796">+91 7248929796</a></p>
-<p><strong>GitHub:</strong>
+ainapureprasad21@gmail.com
+</a>
+</p>
+
+<p>
+<strong>Phone:</strong>
+<a href="tel:+917248929796">
++91 7248929796
+</a>
+</p>
+
+<p>
+<strong>GitHub:</strong>
 <a href="https://github.com/prasad5778"
-target="_blank" rel="noopener">github.com/prasad5778</a></p>
+target="_blank" rel="noopener">
+github.com/prasad5778
+</a>
+</p>
+
 </div>
 </section>
 
@@ -424,10 +596,8 @@ target="_blank" rel="noopener">github.com/prasad5778</a></p>
 
 <footer>
 <p>© Prasad Balaso Ainapure</p>
-<p>Data Analyst | Computer Science Engineer | AI & Machine Learning</p>
+<p>Computer Science Engineer | Data Analyst | AI & Machine Learning</p>
 </footer>
 
 </body>
 </html>
-  
-
